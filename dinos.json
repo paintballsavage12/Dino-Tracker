@@ -1,0 +1,10 @@
+{
+  "rex": {
+    "health": true,
+    "stamina": false,
+    "oxygen": false,
+    "food": false,
+    "weight": false,
+    "melee": false
+  }
+}
